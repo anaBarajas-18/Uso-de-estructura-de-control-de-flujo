@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Times New Roman', Times, serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 600px;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+h2 {
+    color: black;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.input-section {
+    margin-bottom: 2rem;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.button-group {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+button {
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+#btnEvaluar {
+    background-color: #667eea;
+    color: white;
+}
+
+#btnEvaluar:hover {
+    background-color: #5a67d8;
+}
+
+#btnLimpiar {
+    background-color: #e53e3e;
+    color: white;
+}
+
+#btnLimpiar:hover {
+    background-color: #c53030;
+}
+
+.resultado-section {
+    margin: 2rem 0;
+    padding: 1rem;
+    background-color: #f7fafc;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    min-height: 60px;
+}
+
+/* Colores para los resultados */
+.negativo {
+    color: #e53e3e;
+}
+
+.pequeno {
+    color: #3182ce;
+}
+
+.mediano {
+    color: #dd6b20;
+}
+
+.grande {
+    color: #38a169;
+}
+
+.error {
+    color: #e53e3e;
+}
+
+.estadisticas {
+    display: flex;
+    justify-content: space-between;
+    background-color: #edf2f7;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.historial-section {
+    margin-top: 2rem;
+}
+
+#historialLista {
+    list-style: none;
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 0.5rem;
+}
+
+#historialLista li {
+    padding: 0.5rem;
+    margin: 0.3rem 0;
+    background-color: #f7fafc;
+    border-radius: 3px;
+    transition: transform 0.2s;
+}
+
+#historialLista li:hover {
+    transform: translateX(5px);
+}
